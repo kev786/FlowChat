@@ -1,0 +1,5 @@
+include:
+  - path: auth-service/compose.yaml
+  - path: user-service/compose.yaml
+  - path: board-service/compose.yaml
+  - path: chat-service/compose.yaml

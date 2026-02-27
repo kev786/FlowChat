@@ -1,0 +1,16 @@
+server:
+    port: 8761
+
+spring:
+    docker:
+        compose:
+            lifecycle-management: none
+
+eureka:
+    client:
+        register-with-eureka: false
+        fetch-registry: false
+        region: default
+        use-dns-for-fetching-service-urls: false
+        service-url:
+            defaultZone: http://localhost:8761/eureka/

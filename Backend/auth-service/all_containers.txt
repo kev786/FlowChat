@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE           COMMAND                  CREATED        STATUS                     PORTS     NAMES
+d28ea58af5e3   postgres:18.2   "docker-entrypoint.s…"   33 hours ago   Exited (1) 33 hours ago              flowchat-db-board
+1eccaa98648a   postgres:18.2   "docker-entrypoint.s…"   33 hours ago   Exited (1) 6 minutes ago             flowchat-db-auth
+393f2e65ab80   8b9a5682d571    "docker-entrypoint.s…"   3 weeks ago    Exited (0) 5 days ago                takymed-db

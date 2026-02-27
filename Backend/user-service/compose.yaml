@@ -1,0 +1,15 @@
+services:
+  postgres-user:
+    image: postgres:18.2
+    container_name: flowchat-db-user
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: root
+      POSTGRES_DB: user_db
+    ports:
+      - "5434:5432"
+    volumes:
+      - user_data:/var/lib/postgresql/data
+
+volumes:
+  user_data:

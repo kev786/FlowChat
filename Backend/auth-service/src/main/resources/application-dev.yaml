@@ -1,0 +1,40 @@
+spring:
+    datasource:
+        url: jdbc:postgresql://localhost:5433/auth_db
+        username: postgres
+        password: root
+        driver-class-name: org.postgresql.Driver
+    jpa:
+        hibernate:
+            ddl-auto: update
+        open-in-view: false
+        show-sql: true
+        properties:
+            hibernate:
+                "[format_sql]": true
+    mail:
+        host: smtp.gmail.com
+        port: 587
+        username: ${MAIL_USERNAME}
+        password: ${MAIL_PASSWORD}
+        properties:
+            mail:
+                smtp:
+                    auth: true
+                    starttls:
+                        enable: true
+
+logging:
+    level:
+        org:
+            springframework:
+                "[security]": DEBUG
+                "[security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer]": ERROR
+
+eureka:
+    instance:
+        instance-id: ${spring.application.name}:${random.value}
+    client:
+        region: default
+        service-url:
+            defaultZone: http://localhost:8761/eureka/
